@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://io.88866677.xyz"><img src="sp.webp" alt="Banner"></a>
+  <a href="https://io.88866677.xyz"><img src="114035863_p0.png" alt="Banner"></a>
 </p>
 
 <h1 align="center">Hi, I'm <a href="https://io.88866677.xyz">wzwz5200</a>!</h1>
